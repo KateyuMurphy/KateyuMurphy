@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi 👋, I'm Kateyu
+### 🌍 Open Source Maintainer
+> Google Certified Android Developer | Freelancer | Mobile App Developer | Game Developer | API Developer | Software Developer | Web Developer | Open Source lover
 
-<!--
-**KateyuMurphy/KateyuMurphy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💚 What I maintain
+<!-- pin your top repos here -->
 
-Here are some ideas to get you started:
+### 🤝 Contributing
+- Issues and discussions are always welcome
+- PRs: please read `CONTRIBUTING.md` first
+- Be kind — we are all volunteers here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📈 GitHub
+![stats](https://github-readme-stats.vercel.app/api?username=KateyuMurphy&show_icons=true&theme=github_dark)
+
+<!-- no email -->
